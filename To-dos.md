@@ -1,3 +1,5 @@
 Change so columns in import script aren't numbers (use 'type', 'item1', 'item2')
+
 Add rule that checks if any items numbers/ranks are above a certain amount
+
 Change error codes to tell where the error is in the csv
