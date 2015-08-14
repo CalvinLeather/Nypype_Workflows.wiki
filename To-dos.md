@@ -6,4 +6,4 @@ Change error codes to tell where the error is in the csv
 
 
 
-Add a portion that adds in the singletons.
+Add a portion that adds in the singletons. Add in all constituent items in homo and hetero bundles. So output will be original output plus a number of singletons that are contained in bundles.
